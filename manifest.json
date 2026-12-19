@@ -1,0 +1,119 @@
+{
+ "updated": "2026-12-19 10:00",
+ "versions": {
+  "1.21.1": [
+   {
+    "type": "mod",
+    "name": "回响核心",
+    "file": "echocore-2.5.4.jar",
+    "path": "121/echocore-2.5.4.jar",
+    "sha1": "cbce7e996882b11ec43acb0cb084bb2d7a59af1d",
+    "size": 16462389,
+    "prefix": "echocore-"
+   },
+   {
+    "type": "mod",
+    "name": "生肖核心",
+    "file": "shengxiaocore-1.5.3.jar",
+    "path": "121/shengxiaocore-1.5.3.jar",
+    "sha1": "eff3750a1943890632f68ecd83c29b3328b45e35",
+    "size": 1152060,
+    "prefix": "shengxiaocore-"
+   },
+   {
+    "type": "mod",
+    "name": "参与者核心",
+    "file": "participantcore-1.6.1.jar",
+    "path": "121/participantcore-1.6.1.jar",
+    "sha1": "4d28c14e63a4686d7c06e45eb3a8bdcc6d88b2de",
+    "size": 1530172,
+    "prefix": "participantcore-"
+   },
+   {
+    "type": "shaderpack",
+    "name": "光影 v1.4",
+    "file": "终焉之地光影_v1.4.zip",
+    "path": "121/shader.zip",
+    "sha1": "e8eafdbba747155948ed45e49e7b12410ee1b33e",
+    "size": 24513,
+    "prefix": "终焉之地光影_"
+   },
+   {
+    "type": "resourcepack",
+    "name": "资源包",
+    "file": "终焉之地_资源包_1.21.1.zip",
+    "path": "121/resource.zip",
+    "sha1": "c5f72f578a1ac9184d6ae368166256690297360d",
+    "size": 7343553,
+    "prefix": "终焉之地_资源包_"
+   },
+   {
+    "type": "world",
+    "name": "终焉之地地图 v10",
+    "file": "终焉之地_1.21.1.zip",
+    "path": "121/world.zip",
+    "sha1": "e50a8d255073172ea561a1db8bc985f02f479a69",
+    "size": 28136138,
+    "prefix": "",
+    "world": "终焉之地_1.21.1"
+   }
+  ],
+  "1.20.1": [
+   {
+    "type": "mod",
+    "name": "回响核心",
+    "file": "echocore-2.5.3-1.20.1.jar",
+    "path": "120/echocore-2.5.3-1.20.1.jar",
+    "sha1": "fb1bc09eea4db46066c8027c204cfe2f3ce6ea66",
+    "size": 16470202,
+    "prefix": "echocore-"
+   },
+   {
+    "type": "mod",
+    "name": "生肖核心",
+    "file": "shengxiaocore-1.5.3-1.20.1.jar",
+    "path": "120/shengxiaocore-1.5.3-1.20.1.jar",
+    "sha1": "eabe254b40dcd87d29b5e70b61b79a190deef4b1",
+    "size": 1154884,
+    "prefix": "shengxiaocore-"
+   },
+   {
+    "type": "mod",
+    "name": "参与者核心",
+    "file": "participantcore-1.6.1-1.20.1.jar",
+    "path": "120/participantcore-1.6.1-1.20.1.jar",
+    "sha1": "86b8890b4ec9953036d21350f54375de41a6ebe6",
+    "size": 1535640,
+    "prefix": "participantcore-"
+   },
+   {
+    "type": "shaderpack",
+    "name": "光影 v1.4",
+    "file": "终焉之地光影_v1.4.zip",
+    "path": "120/shader.zip",
+    "sha1": "e8eafdbba747155948ed45e49e7b12410ee1b33e",
+    "size": 24513,
+    "prefix": "终焉之地光影_"
+   },
+   {
+    "type": "resourcepack",
+    "name": "资源包",
+    "file": "终焉之地_资源包_1.20.1.zip",
+    "path": "120/resource.zip",
+    "sha1": "52abd98c2e2d5f668be3fc8c52f837182349dfa5",
+    "size": 7035217,
+    "prefix": "终焉之地_资源包_"
+   },
+   {
+    "type": "world",
+    "name": "终焉之地地图 v10",
+    "file": "终焉之地_1.20.1.zip",
+    "path": "120/world.zip",
+    "sha1": "63d8b36b5aa35315566f1a5ddba6522c49931799",
+    "size": 28017828,
+    "prefix": "",
+    "world": "终焉之地_1.20.1"
+   }
+  ]
+ }
+}
