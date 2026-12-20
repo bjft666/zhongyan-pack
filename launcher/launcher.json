@@ -1,9 +1,9 @@
 {
-  "version": 17,
-  "name": "V17",
+  "version": 18,
+  "name": "V18",
   "date": "2026-12-20",
   "file": "launcher/PCL-ShiRiZhongYan.exe",
-  "sha1": "6cf7f79e0bb44ad9f9841781cff3cfcc22ba35f6",
-  "size": 6511104,
-  "notes": "· 密码框改为启动器内的弹窗\n· 百宝箱新增「重新输入密码」"
+  "sha1": "328f2529ed2b933ae305aff31b7d1c1da316d63b",
+  "size": 6512640,
+  "notes": "· 密码弹窗标题改为「密码验证」\n· 启动器更新的下载显示在下载列表里"
 }
