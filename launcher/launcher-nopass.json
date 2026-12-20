@@ -1,0 +1,9 @@
+{
+  "version": 19,
+  "name": "V19 免密码特别版",
+  "date": "2026-12-20",
+  "file": "launcher/PCL-ShiRiZhongYan-NoPass.exe",
+  "sha1": "7116ca8409369308863391e00c18356c035c0965",
+  "size": 6541312,
+  "notes": "· 免密码特别版：打开不需要输入密码，其他功能和 V19 相同\n· 百宝箱「录像」：框选或全屏录制，快捷键默认 Ctrl+Alt+R"
+}
