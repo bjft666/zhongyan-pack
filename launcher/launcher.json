@@ -1,9 +1,9 @@
 {
-  "version": 18,
+  "version": 19,
   "name": "V18",
   "date": "2026-12-20",
   "file": "launcher/PCL-ShiRiZhongYan.exe",
-  "sha1": "328f2529ed2b933ae305aff31b7d1c1da316d63b",
-  "size": 6512640,
-  "notes": "· 密码弹窗标题改为「密码验证」\n· 启动器更新的下载显示在下载列表里"
+  "sha1": "c0070b3a6b25bbfa0475e546725982a1a1b1e1d2",
+  "size": 6541824,
+  "notes": "百宝箱新增「录像」：框选区域或全屏录制，快捷键默认 Ctrl+Alt+R，可暂停、继续、停止、放弃；停止后选择保存位置，长时间录制不限时长。"
 }
