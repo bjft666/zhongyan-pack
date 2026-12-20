@@ -1,9 +1,9 @@
 {
-  "version": 16,
-  "name": "V16",
+  "version": 17,
+  "name": "V17",
   "date": "2026-12-20",
   "file": "launcher/PCL-ShiRiZhongYan.exe",
-  "sha1": "859cff74ac9486c8d6420219882d4a2678bd144d",
-  "size": 6511616,
-  "notes": "· 修复 V15 打开时弹出密码框就报错的问题"
+  "sha1": "6cf7f79e0bb44ad9f9841781cff3cfcc22ba35f6",
+  "size": 6511104,
+  "notes": "· 密码框改为启动器内的弹窗\n· 百宝箱新增「重新输入密码」"
 }
