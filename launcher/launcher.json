@@ -1,0 +1,9 @@
+{
+  "version": 15,
+  "name": "V15",
+  "date": "2026-12-20",
+  "file": "launcher/PCL-ShiRiZhongYan.exe",
+  "sha1": "a541250e11b4a53cd85056f541f770d4c985a33f",
+  "size": 6511104,
+  "notes": "· 帮助页新增「十日终焉 → 更新日志」\n· 百宝箱新增「检查启动器更新」\n· 每天第一次打开需要输入密码"
+}
