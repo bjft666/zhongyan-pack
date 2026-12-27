@@ -1,9 +1,9 @@
 {
-  "version": 21,
-  "name": "V21",
+  "version": 22,
+  "name": "V22",
   "date": "2026-12-27",
   "file": "launcher/PCL-ShiRiZhongYan.exe",
-  "sha1": "93fd695929c073a742db8413d8120a8b6cdc00e2",
-  "size": 6582784,
-  "notes": "· 识字输入准确率提升：识别前转灰度、拉高对比度、深色背景自动反色\n· 按字的实际大小自动放大再识别一遍，减少把「件」「下」认成「卜」的错误"
+  "sha1": "ad16efa8390a99db963ef2cbbdc96e58a6e8ae98",
+  "size": 6591488,
+  "notes": "· 识字输入换用百度开源 PaddleOCR 引擎（离线，第一次用时自动下载约 21 MB），中文准确率大幅提升\n· 启动器文件名跟着版本号走（例如 PCL十日终焉版 V22.exe），桌面快捷方式需要重新建"
 }
