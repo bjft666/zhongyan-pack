@@ -1,9 +1,9 @@
 {
-  "version": 23,
-  "name": "V23",
+  "version": 24,
+  "name": "V24",
   "date": "2026-12-27",
   "file": "launcher/PCL-ShiRiZhongYan.exe",
-  "sha1": "249bcfcc84635c8f3b1b93bf49befd046596a5c1",
-  "size": 6593536,
-  "notes": "· 识字输入新增「下载识别引擎」按钮；还没下载时会先提示下载（约 21 MB，只需一次）\n· V22：换用 PaddleOCR 引擎，中文准确率大幅提升；启动器文件名跟着版本号走"
+  "sha1": "7948fe37568bb1f6abfc87ef1c9fae03f678ea4a",
+  "size": 6594048,
+  "notes": "· 下载识别引擎改为放进下载列表，可以看进度和取消\n· V22–V23：识字换用 PaddleOCR 引擎；启动器文件名跟着版本号走"
 }
