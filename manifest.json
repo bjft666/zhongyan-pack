@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 17:53",
+ "updated": "2026-12-27 18:34",
  "versions": {
   "1.21.1": [
    {
@@ -14,19 +14,19 @@
    {
     "type": "mod",
     "name": "生肖核心",
-    "file": "shengxiaocore-1.5.3.jar",
-    "path": "121/shengxiaocore-1.5.3.jar",
-    "sha1": "eff3750a1943890632f68ecd83c29b3328b45e35",
-    "size": 1152060,
+    "file": "shengxiaocore-1.5.4.jar",
+    "path": "121/shengxiaocore-1.5.4.jar",
+    "sha1": "924fb058bfe03934ad411809f6beb4e4ba77cd2f",
+    "size": 1175063,
     "prefix": "shengxiaocore-"
    },
    {
     "type": "mod",
     "name": "参与者核心",
-    "file": "participantcore-1.6.1.jar",
-    "path": "121/participantcore-1.6.1.jar",
-    "sha1": "4d28c14e63a4686d7c06e45eb3a8bdcc6d88b2de",
-    "size": 1530172,
+    "file": "participantcore-1.6.3.jar",
+    "path": "121/participantcore-1.6.3.jar",
+    "sha1": "5189878ba401f1c268b56bd8b69c1c351d2d89a6",
+    "size": 1563433,
     "prefix": "participantcore-"
    },
    {
