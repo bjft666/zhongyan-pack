@@ -1,9 +1,9 @@
 {
-  "version": 23,
-  "name": "V23 免密码特别版",
+  "version": 24,
+  "name": "V24 免密码特别版",
   "date": "2026-12-27",
   "file": "launcher/PCL-ShiRiZhongYan-NoPass.exe",
-  "sha1": "4eccc80c2abef71e85f90b0e91a7d9e9f94bb713",
+  "sha1": "c435e340f47f5e8946709b004612c973bfbf4599",
   "size": 6593536,
-  "notes": "· 免密码特别版：打开不需要输入密码，其他功能和 V23 相同\n· 识字输入新增「下载识别引擎」按钮与使用前提示"
+  "notes": "· 免密码特别版：打开不需要输入密码，其他功能和 V24 相同\n· 下载识别引擎放进下载列表，可以看进度"
 }
