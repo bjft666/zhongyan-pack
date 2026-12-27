@@ -1,0 +1,2 @@
+rapidocr.zip：PCL 十日终焉版「识字输入」使用的离线文字识别引擎。
+来源：RapidOCR-json v0.2.0（https://github.com/hiroi-sora/RapidOCR-json，MIT 协议，见 LICENSE.txt），只保留简体中文 PP-OCRv4 模型。
