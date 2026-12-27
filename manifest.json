@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 10:00",
+ "updated": "2026-12-27 17:53",
  "versions": {
   "1.21.1": [
    {
     "type": "mod",
     "name": "回响核心",
-    "file": "echocore-2.5.4.jar",
-    "path": "121/echocore-2.5.4.jar",
-    "sha1": "cbce7e996882b11ec43acb0cb084bb2d7a59af1d",
-    "size": 16462389,
+    "file": "echocore-2.5.5.jar",
+    "path": "121/echocore-2.5.5.jar",
+    "sha1": "0d5f2cdbf06badd0e2b165a2c42d2f15671e6b6f",
+    "size": 16555057,
     "prefix": "echocore-"
    },
    {
