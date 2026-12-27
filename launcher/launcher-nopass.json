@@ -1,9 +1,9 @@
 {
-  "version": 22,
-  "name": "V22 免密码特别版",
+  "version": 23,
+  "name": "V23 免密码特别版",
   "date": "2026-12-27",
   "file": "launcher/PCL-ShiRiZhongYan-NoPass.exe",
-  "sha1": "b700aa182159b0e92331c0c188b9a7376dfbf616",
-  "size": 6591488,
-  "notes": "· 免密码特别版：打开不需要输入密码，其他功能和 V22 相同\n· 识字输入换用 PaddleOCR 引擎，中文准确率大幅提升\n· 启动器文件名跟着版本号走"
+  "sha1": "4eccc80c2abef71e85f90b0e91a7d9e9f94bb713",
+  "size": 6593536,
+  "notes": "· 免密码特别版：打开不需要输入密码，其他功能和 V23 相同\n· 识字输入新增「下载识别引擎」按钮与使用前提示"
 }
