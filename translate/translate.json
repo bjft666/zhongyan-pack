@@ -1,0 +1,20 @@
+{
+  "name": "ZhongyanTranslate",
+  "date": "2026-12-31",
+  "size": 120941022,
+  "sha1": "1999eb8d4a80d6e782f42487e3e08e975ecf7646",
+  "parts": [
+    {
+      "file": "translate.zip.001",
+      "size": 94371840,
+      "sha1": "2a503e2d73cc657b41be90a162dc4ea71d55bf80"
+    },
+    {
+      "file": "translate.zip.002",
+      "size": 26569182,
+      "sha1": "3dcd83955fe699f74a4cceaa5d045ac9f2211ae3"
+    }
+  ],
+  "model": "Helsinki-NLP/opus-mt-en-zh (CC-BY 4.0) -> CTranslate2 int8",
+  "ocr_en": "PaddleOCR en_PP-OCRv3_rec (Apache-2.0, ONNX from SWHL/RapidOCR)"
+}

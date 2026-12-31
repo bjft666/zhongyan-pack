@@ -1,1 +1,6 @@
-FAIL (build step failed)
+OCR ch: ["The quick brown fox jumps over the lazy dog.", "Press any key to continue, or close this window", "to cancel the installation. Your progress will be saved."]
+OCR en: ["The quick brown fox jumps over the lazy dog.", "Press any key to continue, or close this window", "to cancel the installation. Your progress will be saved."]
+ready: {"ready": true, "engine": "opus-mt-en-zh (CTranslate2 int8)", "threads": 2} (0.5s)
+req 1 (0.28s): {"id": 1, "ok": true, "results": ["你好,世界! 很高兴见到你!", "棕色的狐狸跳过懒狗", "按任何密钥继续, 或关闭此窗口以取消安装 。你的进步会得到挽救", "棕色的狐狸跳过懒狗按任何密钥继续, 或关闭此窗口以取消安装 。你的进步会得到挽救"]}
+req 2 (0.00s): {"id": 2, "ok": true, "results": ["你好,世界! 很高兴见到你!", "棕色的狐狸跳过懒狗", "按任何密钥继续, 或关闭此窗口以取消安装 。你的进步会得到挽救", "棕色的狐狸跳过懒狗按任何密钥继续, 或关闭此窗口以取消安装 。你的进步会得到挽救"]}
+PASS
