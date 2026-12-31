@@ -1,9 +1,9 @@
 {
-  "version": 31,
-  "name": "V31",
+  "version": 32,
+  "name": "V32",
   "date": "2026-12-31",
   "file": "launcher/PCL-ShiRiZhongYan.exe",
-  "sha1": "bccf157b9eabf6cae10e6b697fa6fbeb65f19be9",
-  "size": 6603776,
-  "notes": "· 一键更新整合包时，所选版本没有装能加载光影的模组（Iris、Oculus 或 OptiFine）就自动跳过光影，装完会提示。"
+  "sha1": "4c06727d7a65894d21db5c5967d99e29a3d16653",
+  "size": 6604800,
+  "notes": "· 一键更新整合包前先检查版本里已装的模组、光影、资源包：已是最新版的直接跳过，不是最新版的才更新；全部最新时提示无需更新。"
 }
