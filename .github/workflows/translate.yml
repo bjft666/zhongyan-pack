@@ -37,7 +37,7 @@ jobs:
     - name: Test (OCR + translate)
       run: |
         curl -sSfL -o rapid.zip https://raw.githubusercontent.com/bjft666/zhongyan-pack/main/ocr/rapidocr.zip
-        mkdir rapid && cd rapid && unzip -q ../rapid.zip && cd ..
+        python -m zipfile -e rapid.zip rapid
         cp out/ZhongyanTranslate/ocr/* rapid/models/
         pk/Scripts/python -m pip install -q pillow
         mkdir -p tools/translate/result
