@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31 19:33",
+ "updated": "2026-12-31 20:13",
  "versions": {
   "1.21.1": [
    {
     "type": "mod",
     "name": "回响核心",
-    "file": "echocore-2.5.8.jar",
-    "path": "121/echocore-2.5.8.jar",
-    "sha1": "2b25eb0dc640cf07014eeb648fb7c4c67f539788",
-    "size": 37769719,
+    "file": "echocore-2.5.9.jar",
+    "path": "121/echocore-2.5.9.jar",
+    "sha1": "ca6b598edcf068855d8284ebbccc92b573212782",
+    "size": 37769835,
     "prefix": "echocore-"
    },
    {
@@ -62,10 +62,10 @@
    {
     "type": "mod",
     "name": "回响核心",
-    "file": "echocore-2.5.8-1.20.1.jar",
-    "path": "120/echocore-2.5.8-1.20.1.jar",
-    "sha1": "53639fbb3b51da29efd3a2a714c596c2b6026830",
-    "size": 37954333,
+    "file": "echocore-2.5.9-1.20.1.jar",
+    "path": "120/echocore-2.5.9-1.20.1.jar",
+    "sha1": "f9a38952ae9202def1595d01bb65e6ff15e8c452",
+    "size": 37954444,
     "prefix": "echocore-"
    },
    {
