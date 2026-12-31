@@ -14,10 +14,10 @@
    {
     "type": "mod",
     "name": "生肖核心",
-    "file": "shengxiaocore-1.5.4.jar",
-    "path": "121/shengxiaocore-1.5.4.jar",
-    "sha1": "924fb058bfe03934ad411809f6beb4e4ba77cd2f",
-    "size": 1175063,
+    "file": "shengxiaocore-1.5.5.jar",
+    "path": "121/shengxiaocore-1.5.5.jar",
+    "sha1": "623f559d0fcbb4638298076fa3582ba4a6b5fb5f",
+    "size": 1188702,
     "prefix": "shengxiaocore-"
    },
    {
@@ -71,10 +71,10 @@
    {
     "type": "mod",
     "name": "生肖核心",
-    "file": "shengxiaocore-1.5.4-1.20.1.jar",
-    "path": "120/shengxiaocore-1.5.4-1.20.1.jar",
-    "sha1": "329890536add0f1752e75938177c5f277d5314e3",
-    "size": 1177655,
+    "file": "shengxiaocore-1.5.5-1.20.1.jar",
+    "path": "120/shengxiaocore-1.5.5-1.20.1.jar",
+    "sha1": "7cafacdc45f4136befc9ae59ee83dfab2270abc2",
+    "size": 1191280,
     "prefix": "shengxiaocore-"
    },
    {
