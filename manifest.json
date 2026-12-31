@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 20:13",
+ "updated": "2026-12-31 20:30",
  "versions": {
   "1.21.1": [
    {
@@ -23,10 +23,10 @@
    {
     "type": "mod",
     "name": "参与者核心",
-    "file": "participantcore-1.6.3.jar",
-    "path": "121/participantcore-1.6.3.jar",
-    "sha1": "5189878ba401f1c268b56bd8b69c1c351d2d89a6",
-    "size": 1563433,
+    "file": "participantcore-1.6.4.jar",
+    "path": "121/participantcore-1.6.4.jar",
+    "sha1": "0b58153853ea4daf8ea556777d5039f57bc77719",
+    "size": 1565725,
     "prefix": "participantcore-"
    },
    {
@@ -80,10 +80,10 @@
    {
     "type": "mod",
     "name": "参与者核心",
-    "file": "participantcore-1.6.3-1.20.1.jar",
-    "path": "120/participantcore-1.6.3-1.20.1.jar",
-    "sha1": "a8a972df0db5a1f3dbdf3b62643a603f482920ff",
-    "size": 1568785,
+    "file": "participantcore-1.6.4-1.20.1.jar",
+    "path": "120/participantcore-1.6.4-1.20.1.jar",
+    "sha1": "53d6629ed68938ca45919c7d06466ee30426f165",
+    "size": 1571278,
     "prefix": "participantcore-"
    },
    {
