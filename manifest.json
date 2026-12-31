@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 18:34",
+ "updated": "2026-12-31 16:55",
  "versions": {
   "1.21.1": [
    {
@@ -62,28 +62,28 @@
    {
     "type": "mod",
     "name": "回响核心",
-    "file": "echocore-2.5.3-1.20.1.jar",
-    "path": "120/echocore-2.5.3-1.20.1.jar",
-    "sha1": "fb1bc09eea4db46066c8027c204cfe2f3ce6ea66",
-    "size": 16470202,
+    "file": "echocore-2.5.5-1.20.1.jar",
+    "path": "120/echocore-2.5.5-1.20.1.jar",
+    "sha1": "8e2868660024eafaf84c006b789ed455c109914d",
+    "size": 16581336,
     "prefix": "echocore-"
    },
    {
     "type": "mod",
     "name": "生肖核心",
-    "file": "shengxiaocore-1.5.3-1.20.1.jar",
-    "path": "120/shengxiaocore-1.5.3-1.20.1.jar",
-    "sha1": "eabe254b40dcd87d29b5e70b61b79a190deef4b1",
-    "size": 1154884,
+    "file": "shengxiaocore-1.5.4-1.20.1.jar",
+    "path": "120/shengxiaocore-1.5.4-1.20.1.jar",
+    "sha1": "329890536add0f1752e75938177c5f277d5314e3",
+    "size": 1177655,
     "prefix": "shengxiaocore-"
    },
    {
     "type": "mod",
     "name": "参与者核心",
-    "file": "participantcore-1.6.1-1.20.1.jar",
-    "path": "120/participantcore-1.6.1-1.20.1.jar",
-    "sha1": "86b8890b4ec9953036d21350f54375de41a6ebe6",
-    "size": 1535640,
+    "file": "participantcore-1.6.3-1.20.1.jar",
+    "path": "120/participantcore-1.6.3-1.20.1.jar",
+    "sha1": "a8a972df0db5a1f3dbdf3b62643a603f482920ff",
+    "size": 1568785,
     "prefix": "participantcore-"
    },
    {
